@@ -1,0 +1,15 @@
+{
+  "_meta": {
+    "package": "cu.sitrans.viajando",
+    "apk_version": "6.4.0",
+    "version_code": 640,
+    "sha256": "6f66dd740c5d99d670717ae03cd624d9aa19c644121b1439a803f035a288d129"
+  },
+  "classes": {
+    "cu.sitrans.viajando.MainActivity": {
+      "clean": "cu.sitrans.viajando.MainActivity",
+      "role": "Flutter launcher",
+      "confidence": "high"
+    }
+  }
+}

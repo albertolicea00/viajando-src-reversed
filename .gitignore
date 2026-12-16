@@ -26,8 +26,7 @@ build/
 dist/
 
 # Binaries & Intermediate Files
-# Uncomment if you prefer hosting the original APK in Releases instead of git history
-# *.apk
+*.apk
 
 # Intermediate Dalvik executables & resources
 *.dex
@@ -35,19 +34,45 @@ dist/
 *.oat
 *.arsc
 
-# Native compiled shared libraries (uncomment if you only want Java/Smali code)
-# **/lib/**/*.so
-
-# Crash dumps & memory profiles
+# Local builds, SDK binaries and disassembly
+*.so
+*.aab
+*.apks
+*.xapk
+*.aar
+*.jar
+*.class
+*.smali
+*.zip
+/app/assets/dexopt/
+.gradle/
+local.properties
 *.hprof
 *.dump
 *.trace
+__pycache__/
+*.py[cod]
 
-# Workspace
-.workspace/**
-!.workspace/**/
-!.workspace/**/.gitkeep
-!.workspace/handoff.md
-scripts/*.cpython-312.pyc
-scripts/__pycache__/*
-scripts/tests/__pycache__/*
+# Local inputs, analysis output and signing material
+/.workspace/
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# Keep the decoded resource subset used for Android analysis.
+/app/res/*
+!/app/res/layout/
+!/app/res/values/
+!/app/res/xml/
+!/app/res/menu/
+/app/assets/*
+!/app/assets/flutter_assets/
+/app/assets/flutter_assets/*
+!/app/assets/flutter_assets/AssetManifest.json
+!/app/assets/flutter_assets/FontManifest.json
+!/app/assets/flutter_assets/NativeAssetsManifest.json
