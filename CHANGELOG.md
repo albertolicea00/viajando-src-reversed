@@ -2,6 +2,7 @@
 
 ## 2026-12-16 — Viajando - v6.4.0.apk — SHA-256: `6f66dd740c5d99d670717ae03cd624d9aa19c644121b1439a803f035a288d129`
 
+- Added the security analysis and linked it from the project overview.
 - Extracted 2 application Java files, manifest, resources and assets. Archived local smali.
 - Documented Android entry points and mapped 1 initial Java reconstructions.
 - Added verification, search, progress and inventory tooling and cross-repository links.

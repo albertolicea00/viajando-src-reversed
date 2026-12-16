@@ -17,6 +17,8 @@ Static analysis of the **Viajando** Android client for passenger transport and t
 
 [MainActivity](src/cu/sitrans/viajando/MainActivity.java) contains no overrides. Its direct superclass is `Lu2/c;` in smali. The FlutterActivity logging tag in that class and the Flutter embedding metadata support the inferred superclass name in the Java reconstruction.
 
+See the [security analysis](docs/security.md) for Android permissions, configuration and review limits.
+
 ## Target metadata
 
 | Field | Value |
